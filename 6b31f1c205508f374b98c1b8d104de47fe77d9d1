@@ -16,6 +16,23 @@
       "message": "This has the fix for b/261569793.",
       "revId": "6b31f1c205508f374b98c1b8d104de47fe77d9d1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad8102a7_09d60e73",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1127078
+      },
+      "writtenOn": "2022-12-08T05:28:15Z",
+      "side": 1,
+      "message": "I will abandon https://android-review.git.corp.google.com/c/platform/prebuilts/r8/+/2327934",
+      "revId": "6b31f1c205508f374b98c1b8d104de47fe77d9d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
